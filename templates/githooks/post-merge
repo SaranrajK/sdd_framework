@@ -1,0 +1,3 @@
+#!/bin/sh
+# SDD framework: git resets file permissions on pull/merge; lock generated/ again.
+python3 .sdd/lock.py lock >/dev/null 2>&1 || true

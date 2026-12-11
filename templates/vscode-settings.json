@@ -1,0 +1,8 @@
+{
+  "files.readonlyInclude": {
+    "generated/**": true,
+    ".sdd/**": true,
+    ".claude/sdd/**": true
+  },
+  "files.readonlyFromPermissions": true
+}

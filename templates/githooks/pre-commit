@@ -1,0 +1,3 @@
+#!/bin/sh
+# SDD framework: block commits that contain hand-edited generated code.
+exec python3 .sdd/check.py --guard-only
