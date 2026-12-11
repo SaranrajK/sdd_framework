@@ -9,6 +9,7 @@ Read by the sdd-builder agent every time.
 5. Follow the interface, data formats and error format in `specs/project.md` exactly.
 6. Logic used by more than one feature goes in a shared module, not copied.
 7. Type hints and a one-line docstring on every public function.
-8. No secrets in code. Read them from environment variables.
+8. No secrets in code. Read them from environment variables, or from a git-ignored local file
+   that specs/project.md names exactly (never commit it; never log or return it).
 9. Dependencies: only those pinned in `specs/project.md`, listed in `generated/requirements.txt` (if any).
 10. Smallest change that satisfies the specs. Keep file names and structure stable between builds.
